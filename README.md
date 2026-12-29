@@ -1,6 +1,6 @@
 # 烬关 · Three.js 国风游戏美术提示词
 
-[复制完整提示词](prompts/master.md)　·　[English prompt](prompts/master.en.md)　·　[20 张高清对比图](gallery/README.md)　·　[22 段录像](films/README.md)　·　[下载整套图文](https://github.com/huajiexiewenfeng/threejs-game-art-prompts/releases/download/v1.0.0/jinguan-kit.zip)
+[复制完整提示词](prompts/master.md)　·　[English prompt](prompts/master.en.md)　·　[20 张高清对比图](gallery/README.md)　·　[22 段录像](films/README.md)　·　[下载整套图文](https://github.com/huajiexiewenfeng/threejs-game-art-prompts/archive/refs/tags/v1.0.0.zip)
 
 **同一个首领，换一套盔甲之后，在一群怪物里还能一眼认出来吗？** 这是我们用 Codex 改《烬关》时，交给 AI 的一道验收题。
 
@@ -39,7 +39,7 @@
 
 ## 离线看图与复制
 
-下载[图文手册](https://github.com/huajiexiewenfeng/threejs-game-art-prompts/releases/download/v1.0.0/jinguan-kit.zip)，完整解压后打开 `index.html`。按左右方向键切图，选「查看提示词」即可复制对应任务。图包里有 7 段动效预览，高清 MP4 按需单独下载。
+下载[图文手册](https://github.com/huajiexiewenfeng/threejs-game-art-prompts/archive/refs/tags/v1.0.0.zip)，完整解压后打开 `index.html`。按左右方向键切图，选「查看提示词」即可复制对应任务。图包里有 7 段动效预览，高清 MP4 按需单独下载。
 
 ## 素材与实测范围
 
