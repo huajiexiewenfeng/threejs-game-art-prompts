@@ -37,6 +37,10 @@
 | [![白麟转头前银焰离口](assets/previews/ink.webp)](prompts/03-skills.md) | [![金龙从战甲上方升起，退场后留下宝光](assets/previews/loot.webp)](prompts/05-loot.md) |
 | 白麟转头追敌时，余焰沿原来的扇面散开。[看三种方案](https://github.com/huajiexiewenfeng/threejs-game-art-prompts/releases/download/v1.0.0/15-qilin-compare.mp4) | 金龙短暂标记稀有掉落，光丝留下，直到角色捡走战甲。[看实战掉落](https://github.com/huajiexiewenfeng/threejs-game-art-prompts/releases/download/v1.0.0/12-hoard.mp4) |
 
+## 离线看图与复制
+
+下载[图文手册](https://github.com/huajiexiewenfeng/threejs-game-art-prompts/releases/download/v1.0.0/jinguan-kit.zip)，完整解压后打开 `index.html`。按左右方向键切图，选「查看提示词」即可复制对应任务。图包里有 7 段动效预览，高清 MP4 按需单独下载。
+
 ## 素材与实测范围
 
 - [高清图包](https://github.com/huajiexiewenfeng/threejs-game-art-prompts/releases/download/v1.0.0/jinguan-images.zip)包含 20 张 1920 × 1080 PNG。模型与首领实战对照 V18 和 V19，技能对照 V15 和 V19。
