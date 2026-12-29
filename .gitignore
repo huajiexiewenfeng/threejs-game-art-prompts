@@ -1,0 +1,10 @@
+.DS_Store
+._*
+*.mp4
+*.webm
+*.mov
+*.zip
+*.log
+*.jg1
+.env*
+node_modules/
